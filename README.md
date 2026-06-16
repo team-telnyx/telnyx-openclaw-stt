@@ -19,20 +19,6 @@ Registers Telnyx as a first-class `mediaUnderstandingProviders` backend so inbou
 - OpenClaw `>=2026.4.0`
 - A valid `TELNYX_API_KEY`
 
-## Video walkthrough
-
-Click the preview to play the setup and verification demo in GitHub:
-
-[![OpenClaw STT setup and verification demo](docs/demo/openclaw-stt-setup-verification-demo.png)](docs/demo/openclaw-stt-setup-verification-demo.mp4)
-
-The video shows the end-to-end flow:
-
-- set `TELNYX_API_KEY` without exposing the real key
-- clone, install dependencies, build, test, and package the plugin
-- install and inspect `telnyx-stt` in OpenClaw
-- generate and play a sample speech input
-- transcribe the sample audio and compare expected text with returned text
-
 ## Install
 
 From a local checkout:
@@ -56,8 +42,6 @@ ocplatform plugins install .
 ```bash
 export TELNYX_API_KEY=KEY...
 ```
-
-After installation, OpenClaw can automatically use Telnyx STT when no other audio transcription provider is configured. To explicitly prefer Telnyx over another provider, add the audio model configuration below.
 
 ### Enable Telnyx for audio transcription
 
