@@ -21,7 +21,7 @@ Registers Telnyx as a first-class `mediaUnderstandingProviders` backend so inbou
 
 ## Video walkthrough
 
-Watch the customer walkthrough: [OpenClaw STT demo](docs/demo/openclaw-stt-customer-proof.mp4)
+Watch the setup and verification demo: [OpenClaw STT demo](docs/demo/openclaw-stt-customer-proof.mp4)
 
 The video shows the end-to-end flow:
 
